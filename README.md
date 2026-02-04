@@ -28,7 +28,7 @@ O objetivo é criar uma interface moderna ("Modo Áudio") para consumo de stream
 * `ContentView.swift`: A tela do player ("Modo Áudio") com controles visuais.
 
 ## 🙏 Agradecimentos
-Desenvolvido com o apoio técnico e mentoria do **Time de iOS do Globoplay**.
+Desenvolvido com o apoio técnico e mentoria do **Time Apple do Globoplay**.
 
 ---
 <div align="center">
